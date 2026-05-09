@@ -1,0 +1,14 @@
+.hop{
+width: 70%;
+border: 1px solid black; 
+padding:5px;
+margin-left: 10px;
+}
+.text{
+color: rgb(72, 107, 183);
+}
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
